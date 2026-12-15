@@ -1,11 +1,12 @@
 
 {
   "enabled": true,
-  "versionCode": 10506,
-  "versionName": "1.5.6",
-  "apkUrl": "https://github.com/OstaninOn/bby-release-7294/releases/download/v1.5.6/by.belgeeby.app_1.5.6.apk",
-  "sha256": "224f44c757fafdb9ed1b633a174d3772022763e41629d853d4914b45d675cd32",
-  "changelog": "Обновлены реквизиты поддержки",
+  "versionCode": 10507,
+  "versionName": "1.5.7",
+  "apkUrl": "https://github.com/OstaninOn/bby-release-7294/releases/download/v1.5.7/by.belgeeby.app_1.5.7.apk",
+  "sha256": "9113ea5cef10ba444f08c5652106d0aa4f2ccaf13aca0c74dfc14f11566211f0",
+  "changelog": "Добавлено главное меню Atlas Pro.\nРазрешение проекции Atlas Pro 1920 × 720.\nДобавлены браузер, YouTube и Android Auto в режиме Atlas Pro.\nУлучшен предпросмотр обоих режимов.\nИсправлено растягивание изображения.\nДобавлена кнопка «Что нового».",
   "forceUpdate": false
 }
+
 
