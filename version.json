@@ -1,7 +1,7 @@
 {
   "enabled": true,
-  "versionCode": 10504,
-  "versionName": "1.5.4",
+  "versionCode": 10505,
+  "versionName": "1.5.5",
   "apkUrl": "https://github.com/OstaninOn/bby-release-7294/releases/download/v1.5.4/by.belgeeby.app_1.5.4.apk",
   "sha256": "9ab982a81ba4fee2fd533de24306a0e1a749c83b94aed25f6b7397eee72df8a0",
   "changelog": "Обновление BelgeeBY 1.5.4",
