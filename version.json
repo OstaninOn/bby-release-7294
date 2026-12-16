@@ -1,10 +1,10 @@
 {
   "enabled": true,
-  "versionCode": 10508,
-  "versionName": "1.5.8",
-  "apkUrl": "https://github.com/OstaninOn/bby-release-7294/releases/download/v1.5.8/by.belgeeby.app_1.5.8.apk",
-  "sha256": "086f3e57607bbccecb5ce401c6f7b11d7a5ab788be212b3043ef29a032d208f1",
-  "changelog": "Большое обновление AA-FreeTUGA 1.5.8!\n\n• Полностью обновлённый рабочий стол\n• 12 циферблатов часов\n• 6 стилей иконок\n• 8 вариантов виджетов\n• Свободное перемещение элементов\n• Выбор обоев непосредственно на ГУ\n• Затемнение и размытие обоев\n• Плавные анимации в стиле iPhone\n• Увеличенный интерфейс настроек\n• Новая иконка и заставка",
+  "versionCode": 10509,
+  "versionName": "1.5.9",
+  "apkUrl": "https://github.com/OstaninOn/bby-release-7294/releases/download/v1.5.9/by.belgeeby.app_1.5.9.apk",
+  "sha256": "75c28a023053608707f293f63c69dc6205bb2f131259954edd279cadf73505e7",
+  "changelog": "Добавлена кнопка Telegram-канала в разделе поддержки приложения.",
   "forceUpdate": false
 }
 
