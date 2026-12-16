@@ -1,11 +1,10 @@
-
 {
   "enabled": true,
-  "versionCode": 10507,
-  "versionName": "1.5.7",
-  "apkUrl": "https://github.com/OstaninOn/bby-release-7294/releases/download/v1.5.7/by.belgeeby.app_1.5.7.apk",
-  "sha256": "9113ea5cef10ba444f08c5652106d0aa4f2ccaf13aca0c74dfc14f11566211f0",
-  "changelog": "Добавлено главное меню Atlas Pro.\nРазрешение проекции Atlas Pro 1920 × 720.\nДобавлены браузер, YouTube и Android Auto в режиме Atlas Pro.\nУлучшен предпросмотр обоих режимов.\nИсправлено растягивание изображения.\nДобавлена кнопка «Что нового».",
+  "versionCode": 10508,
+  "versionName": "1.5.8",
+  "apkUrl": "https://github.com/OstaninOn/bby-release-7294/releases/download/v1.5.8/by.belgeeby.app_1.5.8.apk",
+  "sha256": "086f3e57607bbccecb5ce401c6f7b11d7a5ab788be212b3043ef29a032d208f1",
+  "changelog": "Большое обновление AA-FreeTUGA 1.5.8!\n\n• Полностью обновлённый рабочий стол\n• 12 циферблатов часов\n• 6 стилей иконок\n• 8 вариантов виджетов\n• Свободное перемещение элементов\n• Выбор обоев непосредственно на ГУ\n• Затемнение и размытие обоев\n• Плавные анимации в стиле iPhone\n• Увеличенный интерфейс настроек\n• Новая иконка и заставка",
   "forceUpdate": false
 }
 
