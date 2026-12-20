@@ -1,10 +1,10 @@
 {
   "enabled": true,
-  "versionCode": 10600,
-  "versionName": "1.6.0",
-  "apkUrl": "https://github.com/OstaninOn/bby-release-7294/releases/download/v1.6.0/AA-FreeTUGA-1.6.0.apk",
-  "sha256": "51c1bbfb1e4e5876acc73fce76606a2075f34e6e90fb84e7737de3710cf1796d",
-  "changelog": "Добавлена экспериментальная поддержка CarbitLink по USB. Автоматическое определение QDLink и CarbitLink. Обновлена кнопка FT. Добавлено имя получателя в реквизитах с возможностью копирования.",
+  "versionCode": 10601,
+  "versionName": "1.6.1",
+  "apkUrl": "https://github.com/OstaninOn/bby-release-7294/releases/download/v1.6.1/AA-FreeTUGA-1.6.1.apk",
+  "sha256": "0c0414462241504fd1b3d428c7ccd77e2d019b90c3e41b4660794afc6c552a27",
+  "changelog": "Новый музыкальный плеер с интеграцией Android Auto. Управление музыкой с виджета. Перемотка, лайки и дизлайки. Полноэкранный и компактный режимы плеера. Улучшенные анимации. Добавлены три новых набора иконок. Для расширенного управления музыкой предоставьте приложению специальный доступ к уведомлениям.",
   "forceUpdate": false
 }
 
