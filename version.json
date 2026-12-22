@@ -1,10 +1,10 @@
 {
+  "versionCode": 10604,
+  "versionName": "1.6.4",
+  "apkUrl": "https://github.com/OstaninOn/bby-release-7294/releases/download/v1.6.4/AA-FreeTUGA-1.6.4.apk",
+  "sha256": "4d6c3859cfc91493918fb7c6665d9aa11dc7110df28a63334ef113dfd41ee162",
+  "changelog": "Оптимизация  изоброжения на Атлас.Добавлена заставка.Улучшено расположение иконок. Оптимизированы размеры и расстояния между иконками. Улучшено перетаскивание и выравнивание. Исправлено сохранение позиций при изменении оформления. Улучшено отображение подписей.",
   "enabled": true,
-  "versionCode": 10603,
-  "versionName": "1.6.3",
-  "apkUrl": "https://github.com/OstaninOn/bby-release-7294/releases/download/v1.6.3/AA-FreeTUGA-1.6.3.apk",
-  "sha256": "5128bcf6aab7d2d1267872316c31dab3d2b75408f5bedd0cc014710eaa4a2051",
-  "changelog": "В режиме Atlas Pro скорректирована обработка касаний левой панели Android Auto, включая значки Навигатора и Яндекс Музыки.",
   "forceUpdate": false
 }
 
