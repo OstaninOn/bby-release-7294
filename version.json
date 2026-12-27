@@ -1,10 +1,10 @@
 {
-  "versionCode": 10605,
-  "versionName": "1.6.5",
-  "apkUrl": "https://github.com/OstaninOn/bby-release-7294/releases/download/v1.6.5/AA-FreeTUGA-1.6.5.apk",
-  "sha256": "c7b00fb2c3be6dbbd194b67359b5c6645d6e425639a8d4167528128430249800",
-  "changelog": "В настройках добавлен раздел чтения логов. Обновлено оформление настроек и рабочего стола. Улучшены иконки, часы, виджеты и музыкальный плеер. Расширены возможности персонализации. Обновлён журнал приложения.",
   "enabled": true,
+  "versionCode": 10606,
+  "versionName": "1.6.6",
+  "apkUrl": "https://github.com/OstaninOn/bby-release-7294/releases/download/v1.6.6/AA-FreeTUGA-1.6.6.apk",
+  "sha256": "10b2ca7b28f262f6b64db50ab7d446ee59b910136abe7e5e071a991bab729671",
+  "changelog": "добавлены виджеты Яндекс Навигатора( круглые и квадратные ).\nДобавлен Кинопоиск.\nДобавлены иконки Кинопоиска во всех стилях.\nОбновлена белая 3D-иконка.\nИсправлена работа кнопки Назад.\nНастроено десктопное отображение Кинопоиска.",
   "forceUpdate": false
 }
 
