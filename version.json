@@ -1,10 +1,11 @@
 {
   "enabled": true,
-  "versionCode": 10606,
-  "versionName": "1.6.6",
-  "apkUrl": "https://github.com/OstaninOn/bby-release-7294/releases/download/v1.6.6/AA-FreeTUGA-1.6.6.apk",
-  "sha256": "10b2ca7b28f262f6b64db50ab7d446ee59b910136abe7e5e071a991bab729671",
-  "changelog": "добавлены виджеты Яндекс Навигатора( круглые и квадратные ).\nДобавлен Кинопоиск.\nДобавлены иконки Кинопоиска во всех стилях.\nОбновлена белая 3D-иконка.\nИсправлена работа кнопки Назад.\nНастроено десктопное отображение Кинопоиска.",
+  "versionCode": 10607,
+  "versionName": "1.6.7",
+  "apkUrl": "https://github.com/OstaninOn/bby-release-7294/releases/download/v1.6.7/AA-FreeTUGA-1.6.7.apk",
+  "sha256": "39f527b036a5f6afdcc94929399e81a67138fbadcb7f0b4c8a394d7f8c04bd1b",
+  "changelog": "Обновлены окна YouTube, браузера, Кинопоиска и музыки. Добавлен прямоугольный виджет Яндекс Навигатора. Улучшено распознавание маршрута на поворотах. Расстановка иконок и виджетов сохраняется после перетаскивания.",
   "forceUpdate": false
 }
+
 
